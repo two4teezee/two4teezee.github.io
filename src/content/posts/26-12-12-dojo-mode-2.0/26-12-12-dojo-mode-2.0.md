@@ -1,11 +1,11 @@
 ---
 title: 'Release: Ikemen GO Dojo Mode'
-published: 2026-12-12
+published: 2026-12-31
 description: 'Builds off Ikemen GO Trials Mode, now with Tutorials and many new features'
 image: 'dojo_splash.webp'
 tags: [Ikemen GO, Module, Trials, Tutorials, Dojo]
 category: 'Release'
-draft: true 
+draft: false 
 lang: ''
 ---
 ::github{repo="two4teezee/Ikemen-GO-Dojo-Mode"}
